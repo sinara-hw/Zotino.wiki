@@ -9,7 +9,6 @@ Artiq docs/drivers link will be added once they are written!
 ## Overview
 
 - **Current hardware revision**: Rev 1.1 (first prototype)
-- **Cost**: €500 (estimate)
 - **Width**: 4HP
 - **Channel count**: 32
 - **Resolution**: 16-bit
