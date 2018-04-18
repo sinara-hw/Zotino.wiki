@@ -4,7 +4,7 @@ This project originated here: https://github.com/m-labs/sinara/wiki/Zotino.
 
 Artiq docs/drivers link will be added once they are written!
 
-![Zotino DAC PCB](https://github.com/m-labs/sinara/blob/master/Drawings/3U%20DAC%20photo%20top.jpg)
+[![Zotino v1.1 top](images/Zotino_v1.1_top_small.jpg)](images/Zotino_v1.1_top_small.jpg)
 
 ## Overview
 
