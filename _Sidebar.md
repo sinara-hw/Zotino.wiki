@@ -1,5 +1,5 @@
 [Zotino](Home)  
-[white-wire-fixes-for-v1.1-and-1.2](https://github.com/sinara-hw/Zotino/wiki/white-wire-fixes-for-v1.1-and-1.2)
+[v1.1/v1.2 White-wire Fixes](https://github.com/sinara-hw/Zotino/wiki/white-wire-fixes-for-v1.1-and-1.2)
 
 
 [Main Sinara Wiki](https://github.com/sinara-hw/meta/wiki)
