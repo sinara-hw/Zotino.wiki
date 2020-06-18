@@ -1,9 +1,8 @@
+# Zotino
 
 Zotino is a  32-channel, 16-bit DAC EEM with an update rate of 1MSPS (divided between the channels). It was designed for low noise and good stability.
-This project originated here: https://github.com/m-labs/sinara/wiki/Zotino. 
 
-[![Zotino v1.1 top](images/Zotino_v1.1_top_small.jpg)](images/Zotino_v1.1_top_small.jpg)
-
+Design files (schematics, PCB layouts, BOMs) can be found at [Zotino/releases](https://github.com/sinara-hw/Zotino/releases).
 ## Overview
 
 - **Current hardware revision**: Rev 1.1
@@ -17,6 +16,8 @@ This project originated here: https://github.com/m-labs/sinara/wiki/Zotino.
 - **DAC**: [AD5372BCPZ](https://www.analog.com/media/en/technical-documentation/data-sheets/AD5372_5373.pdf)
 - **EEM connectors**: power and digital communication supplied by a single EEM connector.
 - **Power consumption**: 3W without load, 8.7W with max load on all channels.
+
+[![Zotino v1.1 top](images/Zotino_v1.1_top_small.jpg)](images/Zotino_v1.1_top_small.jpg)
 
 ## Measurements and simulations
 
