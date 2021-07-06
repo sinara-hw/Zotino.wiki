@@ -34,4 +34,4 @@ To do, but include self-heating. Worst-case OpAmp self-heating is about 25C. At 
 * Zotino connects the 32 channels to both (a) a HD68 connector on its front panel and (b) to four IDC connectors on the board.
 * HD68-to-HD68 cables are available from various sources.
 * At the remote end, the HD68 connection can be broken out to four IDC connectors using [HD68-IDC](https://github.com/sinara-hw/meta/wiki/HD68-IDC).
-* Each IDC connection with 8 channels (either directly from Zotino or from the HD68-IDC board) can be broken out to BNC using [BNC-IDC](https://github.com/sinara-hw/BNC_IDC/wiki). That board can be placed in the same crate as Zotino or remotely together with HD68-IDC.
+* Each IDC connection with 8 channels (either directly from Zotino or from the HD68-IDC board) can be broken out to BNC or MCX using [BNC-IDC](https://github.com/sinara-hw/BNC_IDC/wiki), or SMA using [SMA-IDC](https://github.com/sinara-hw/SMA_IDC_Adapter/wiki). That board can be placed in the same crate as Zotino or remotely together with HD68-IDC.
